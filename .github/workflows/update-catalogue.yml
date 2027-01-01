@@ -1,0 +1,347 @@
+name: Synchronize artist catalogue
+
+# Runs for uploads and manual catalogue edits on the repository's default branch.
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: artist-catalogue-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+      ARTIST_NAME: "Ali Jita"
+      CATALOGUE_PATH: "songs.json"
+      DEFAULT_COLLECTION_ID: "ali_jita_songs"
+      DEFAULT_COLLECTION_NAME: "Ali Jita Songs"
+      FOLDER_ALBUMS: "false"
+      CREATE_IF_MISSING: "false"
+      FIX_ZEHRA: "true"
+      AUDIO_EXTENSIONS: ".mp3"
+    steps:
+      - name: Update catalogue using Git metadata only
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          python3 - <<'PYTHON_SYNC'
+          """Sync a schemaVersion 1 music catalogue from Git tree metadata only."""
+          import base64
+          import copy
+          import hashlib
+          import json
+          import os
+          import re
+          import time
+          from collections import defaultdict
+          from pathlib import PurePosixPath
+          from urllib.error import HTTPError
+          from urllib.parse import quote, unquote, urlsplit
+          from urllib.request import Request, urlopen
+
+
+          def safe_path(path):
+              return (isinstance(path, str) and bool(path) and not path.startswith("/")
+                      and all(part not in ("", ".", "..") for part in path.split("/")))
+
+
+          def scan_audio(tree, extensions):
+              if tree.get("truncated") is not False:
+                  raise ValueError("Git tree is incomplete. Refusing a partial catalogue update.")
+              files = {}
+              small = 0
+              for entry in tree["tree"]:
+                  path = entry["path"]
+                  if entry.get("type") != "blob" or entry.get("mode") not in ("100644", "100755"):
+                      continue
+                  if not safe_path(path) or any(p.startswith(".") for p in path.split("/")):
+                      continue
+                  if PurePosixPath(path).suffix.lower() not in extensions:
+                      continue
+                  size = entry.get("size")
+                  if not isinstance(size, int) or size < 0:
+                      raise ValueError("Audio entry lacks a valid size")
+                  if size < 1024:
+                      # Git LFS pointers, empty files and likely placeholders are not audio.
+                      small += 1
+                      continue
+                  sha = entry.get("sha", "")
+                  if not re.fullmatch(r"(?:[0-9a-f]{40}|[0-9a-f]{64})", sha):
+                      raise ValueError("Invalid Git blob hash")
+                  files[path] = {"sha": sha, "size": size}
+              return files, small
+
+
+          def raw_url(repo, branch, path):
+              return f"https://raw.githubusercontent.com/{repo}/{quote(branch, safe='/')}/{quote(path, safe='/')}"
+
+
+          def local_path(url, repo, branch):
+              if not isinstance(url, str):
+                  return None
+              parsed = urlsplit(url)
+              if parsed.scheme != "https" or parsed.netloc.lower() != "raw.githubusercontent.com":
+                  return None
+              decoded = unquote(parsed.path)
+              prefix = f"/{repo}/{branch}/"
+              if not decoded.startswith(prefix):
+                  return None
+              path = decoded[len(prefix):]
+              return path if safe_path(path) else None
+
+
+          def new_title(path, fix_zehra):
+              title = PurePosixPath(path).stem.replace("_", " ")
+              title = " ".join(title.split())
+              if fix_zehra:
+                  title = re.sub(r"\bzehra\b", "Zahra", title, flags=re.I)
+              return title
+
+
+          def choose_album(path, config, collections):
+              default = config["default_id"]
+              parts = path.split("/")
+              if not config["folder_albums"] or len(parts) == 1:
+                  return default
+              folder = parts[0]
+              # Storage folders must never become Albums by accident.
+              if folder.casefold() in {"song", "songs", "audio", "audios", "mp3", "music", "singles", "default"}:
+                  return default
+              label = re.sub(r"[_-]+", " ", folder).strip()
+              label = re.sub(r"\s+album$", "", label, flags=re.I).strip() or folder
+              same_name = [k for k, v in collections.items() if v["name"].casefold() == label.casefold()]
+              if len(same_name) == 1:
+                  return same_name[0]
+              cid = "folder-" + hashlib.sha256(folder.encode()).hexdigest()[:16]
+              if cid not in collections:
+                  collections[cid] = {"id": cid, "name": label, "trackCount": 0, "trackIds": []}
+              return cid
+
+
+          def build_catalogue(tree, existing, config):
+              files, small = scan_audio(tree, config["extensions"])
+              if existing is None:
+                  if not config["create_if_missing"]:
+                      raise ValueError("Catalogue is missing. Upload the existing seed JSON before enabling sync.")
+                  existing = {"schemaVersion": 1, "collections": [], "tracks": []}
+              data = copy.deepcopy(existing)
+              if data.get("schemaVersion") != 1 or not isinstance(data.get("tracks"), list) or not isinstance(data.get("collections"), list):
+                  raise ValueError("Expected schemaVersion 1 with collections and tracks arrays")
+              tracks = data["tracks"]
+              collections = {}
+              for collection in data["collections"]:
+                  cid = collection.get("id")
+                  if not isinstance(cid, str) or not cid or cid in collections or not isinstance(collection.get("name"), str):
+                      raise ValueError("Invalid or duplicate collection ID")
+                  if not isinstance(collection.get("trackIds"), list):
+                      raise ValueError("Collection trackIds must be a list")
+                  collections[cid] = collection
+              default_id = config["default_id"]
+              if default_id not in collections:
+                  collections[default_id] = {"id": default_id, "name": config["default_name"], "trackCount": 0, "trackIds": []}
+
+              ids = set()
+              for t in tracks:
+                  tid = t.get("id")
+                  if not isinstance(tid, str) or not tid or tid in ids:
+                      raise ValueError("Invalid or duplicate existing track ID")
+                  ids.add(tid)
+                  if t.get("collectionId") not in collections:
+                      raise ValueError(f"Track {tid} refers to an unknown collection")
+                  if not isinstance(t.get("title"), str) or not t["title"].strip():
+                      raise ValueError(f"Track {tid} has no title")
+                  url = t.get("audioUrl")
+                  if url is not None and (not isinstance(url, str) or not url.startswith("https://")):
+                      raise ValueError(f"Track {tid} does not have a valid HTTPS audio URL")
+              for collection in collections.values():
+                  if any(tid not in ids for tid in collection["trackIds"]):
+                      raise ValueError("Collection contains unknown track IDs; repair manual edits before syncing")
+                  collection["trackIds"] = list(dict.fromkeys(collection["trackIds"]))
+
+              repo, branch = config["repo"], config["branch"]
+              by_sha = defaultdict(list)
+              for p, entry in files.items():
+                  by_sha[entry["sha"]].append(p)
+              for paths in by_sha.values():
+                  paths.sort(key=lambda p: (p.casefold(), p))
+              occupied = set()
+              represented = set()
+              missing = []
+              moved = 0
+              external = 0
+
+              # First register all existing paths. A file retag at the same path retains its ID.
+              # A URL not belonging to this repository is metadata only; it is never fetched.
+              for t in tracks:
+                  p = local_path(t.get("audioUrl"), repo, branch)
+                  if p is None:
+                      external += 1
+                      continue
+                  if p in files:
+                      occupied.add(p)
+                      represented.add(files[p]["sha"])
+                      t["path"] = p
+                      t["blobSha"] = files[p]["sha"]
+                      t["sizeBytes"] = files[p]["size"]
+                  else:
+                      missing.append((t, p))
+
+              # Match moves by a previously recorded Git hash, never by title similarity.
+              unresolved = 0
+              for t, p in missing:
+                  sha = t.get("blobSha")
+                  candidates = [q for q in by_sha.get(sha, []) if q not in occupied]
+                  if len(candidates) == 1 and sha not in represented:
+                      q = candidates[0]
+                      t.update(path=q, audioUrl=raw_url(repo, branch, q), blobSha=sha, sizeBytes=files[q]["size"])
+                      occupied.add(q)
+                      represented.add(sha)
+                      moved += 1
+                  else:
+                      # Never delete catalogue entries without the owner's explicit edit.
+                      unresolved += 1
+
+              added = 0
+              aliases = 0
+              for path, entry in sorted(files.items(), key=lambda x: (x[0].casefold(), x[0])):
+                  if path in occupied:
+                      continue
+                  sha = entry["sha"]
+                  if sha in represented:
+                      aliases += 1
+                      continue
+                  tid = "git-" + sha
+                  if tid in ids:
+                      tid += "-" + hashlib.sha256(path.encode()).hexdigest()[:16]
+                  if tid in ids:
+                      raise ValueError("Generated track ID conflicts with existing catalogue")
+                  cid = choose_album(path, config, collections)
+                  tracks.append({"id": tid, "title": new_title(path, config["fix_zehra"]),
+                                 "collectionId": cid, "artist": config["artist"], "featuredArtist": None,
+                                 "durationSeconds": None, "fileStatus": "listed", "audioUrl": raw_url(repo, branch, path),
+                                 "path": path, "blobSha": sha, "sizeBytes": entry["size"]})
+                  ids.add(tid)
+                  occupied.add(path)
+                  represented.add(sha)
+                  added += 1
+
+              # Preserve existing manual memberships, add each track to its primary collection,
+              # and update counts. Never turn an ordinary storage directory into an album by default.
+              for t in tracks:
+                  c = collections[t["collectionId"]]
+                  if t["id"] not in c["trackIds"]:
+                      c["trackIds"].append(t["id"])
+              for c in collections.values():
+                  c["trackCount"] = len(c["trackIds"])
+              data["collections"] = list(collections.values())
+              if "trackCount" in data:
+                  data["trackCount"] = len(tracks)
+              if "collectionCount" in data:
+                  data["collectionCount"] = len(collections)
+              # Content-derived revision also picks up manual title/album edits without a clock.
+              revision = copy.deepcopy(data)
+              revision.pop("assetRevision", None)
+              data["assetRevision"] = hashlib.sha256(json.dumps(revision, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode()).hexdigest()
+              if len(tracks) < len(existing["tracks"]):
+                  raise ValueError("Refusing to remove existing tracks")
+              stats = {"audio_files": len(files), "tracks": len(tracks), "new_tracks": added,
+                       "exact_duplicate_paths_skipped": aliases, "small_files_skipped": small,
+                       "moved_tracks": moved, "unresolved_existing_paths": unresolved,
+                       "external_or_pending_tracks_preserved": external}
+              return data, stats
+
+
+          def api(repo, token, method, path, body=None):
+              # This endpoint is deliberately restricted to GitHub metadata APIs. Never request MP3 bytes.
+              url = f"https://api.github.com/repos/{repo}/{path}"
+              headers = {"Accept": "application/vnd.github+json", "Authorization": f"Bearer {token}",
+                         "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "artist-catalogue-sync"}
+              payload = json.dumps(body).encode() if body is not None else None
+              if payload is not None:
+                  headers["Content-Type"] = "application/json"
+              with urlopen(Request(url, data=payload, headers=headers, method=method), timeout=45) as response:
+                  return json.load(response)
+
+
+          def env_config():
+              cfg = {"repo": os.environ["GITHUB_REPOSITORY"], "branch": os.environ["DEFAULT_BRANCH"],
+                     "catalogue_path": os.environ["CATALOGUE_PATH"], "artist": os.environ["ARTIST_NAME"],
+                     "default_id": os.environ["DEFAULT_COLLECTION_ID"], "default_name": os.environ["DEFAULT_COLLECTION_NAME"],
+                     "folder_albums": os.environ.get("FOLDER_ALBUMS", "false").lower() == "true",
+                     "fix_zehra": os.environ.get("FIX_ZEHRA", "false").lower() == "true",
+                     "create_if_missing": os.environ.get("CREATE_IF_MISSING", "false").lower() == "true",
+                     "extensions": {x.strip().lower() for x in os.environ.get("AUDIO_EXTENSIONS", ".mp3").split(",") if x.strip()}}
+              if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", cfg["repo"]):
+                  raise ValueError("Invalid repository name")
+              if not safe_path(cfg["catalogue_path"]) or not cfg["catalogue_path"].endswith(".json"):
+                  raise ValueError("Catalogue must be a repository-relative JSON path")
+              if any(not cfg[k].strip() or cfg[k].startswith("REPLACE_WITH_") for k in ("artist", "default_id", "default_name")):
+                  raise ValueError("Fill in artist and default collection configuration")
+              if not cfg["extensions"] or any(not re.fullmatch(r"\.[a-z0-9]+", x) for x in cfg["extensions"]):
+                  raise ValueError("Invalid audio extension list")
+              return cfg
+
+
+          def run(config, request):
+              branch = quote(config["branch"], safe="/")
+              ref_get = f"git/ref/heads/{branch}"
+              ref_set = f"git/refs/heads/{branch}"
+              path = config["catalogue_path"]
+              for attempt in range(1, 5):
+                  head = request("GET", ref_get)["object"]["sha"]
+                  commit = request("GET", f"git/commits/{head}")
+                  base_tree = commit["tree"]["sha"]
+                  tree = request("GET", f"git/trees/{base_tree}?recursive=1")
+                  if tree.get("truncated") is not False:
+                      raise ValueError("Repository tree is truncated. No changes written.")
+                  item = next((t for t in tree["tree"] if t["path"] == path), None)
+                  if item is not None:
+                      if item.get("type") != "blob" or item.get("mode") not in ("100644", "100755"):
+                          raise ValueError("Catalogue path is not a regular JSON file")
+                      blob = request("GET", f"git/blobs/{item['sha']}")
+                      if blob.get("encoding") != "base64":
+                          raise ValueError("Unexpected catalogue encoding")
+                      existing = json.loads(base64.b64decode(blob["content"]).decode("utf-8-sig"))
+                  else:
+                      existing = None
+                  data, stats = build_catalogue(tree, existing, config)
+                  print(json.dumps(stats, sort_keys=True))
+                  if data == existing:
+                      print("Catalogue already current. No commit needed.")
+                      return stats
+                  content = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+                  new_tree = request("POST", "git/trees", {"base_tree": base_tree,
+                        "tree": [{"path": path, "mode": "100644", "type": "blob", "content": content}]})["sha"]
+                  new_commit = request("POST", "git/commits", {"message": "Refresh artist audio catalogue",
+                        "tree": new_tree, "parents": [head]})["sha"]
+                  try:
+                      # A non-forced ref update cannot overwrite simultaneous owner commits.
+                      request("PATCH", ref_set, {"sha": new_commit, "force": False})
+                  except HTTPError as exc:
+                      if exc.code in (409, 422) and request("GET", ref_get)["object"]["sha"] != head and attempt < 4:
+                          print("Branch changed during update. Retrying against the latest tree.")
+                          time.sleep(attempt)
+                          continue
+                      raise
+                  print(f"Catalogue committed: {new_commit}")
+                  return stats
+              raise RuntimeError("Could not safely publish catalogue after concurrent branch updates")
+
+
+          if __name__ == "__main__":
+              cfg = env_config()
+              try:
+                  run(cfg, lambda method, path, body=None: api(cfg["repo"], os.environ["GITHUB_TOKEN"], method, path, body))
+              except HTTPError as exc:
+                  # Never print response bodies, token headers or existing audio URLs.
+                  raise SystemExit(f"GitHub API returned HTTP {exc.code}. Check Actions permissions and branch protection.") from None
+          PYTHON_SYNC
