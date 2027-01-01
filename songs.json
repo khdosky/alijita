@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "assetRevision": "ali-jita-2027-01-01-001",
+  "assetRevision": "36fa722e7be9bd7ecd8f63444a698020a5f3b9247051d2558afe410d2fea833f",
   "collections": [
     {
       "id": "ali_jita_songs",
@@ -237,7 +237,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Abba%20gida%20gida%20Ali%20jita%20x%20Ado%20gwanja.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Abba%20gida%20gida%20Ali%20jita%20x%20Ado%20gwanja.mp3",
+      "path": "Abba gida gida Ali jita x Ado gwanja.mp3",
+      "blobSha": "3f36e4ebdcb93924eeefc8d734698bc2d7237205",
+      "sizeBytes": 6097580
     },
     {
       "id": "song_164",
@@ -247,7 +250,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Abdullahi%20Sarkin%20Fulani.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Abdullahi%20Sarkin%20Fulani.mp3",
+      "path": "Abdullahi Sarkin Fulani.mp3",
+      "blobSha": "7de048775acb90c74afb07b9321e88af9b823c3a",
+      "sizeBytes": 19716140
     },
     {
       "id": "song_165",
@@ -257,7 +263,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Abdulrahman%20X%20Fatima.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Abdulrahman%20X%20Fatima.mp3",
+      "path": "Abdulrahman X Fatima.mp3",
+      "blobSha": "afedab791fcea1895929f5b0047ff258f30045ad",
+      "sizeBytes": 3667244
     },
     {
       "id": "song_166",
@@ -267,7 +276,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Addu%27a.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Addu%27a.mp3",
+      "path": "Addu'a.mp3",
+      "blobSha": "53221f1e20e3dd1e9d91b9e15ef7d619cf440a91",
+      "sizeBytes": 6220076
     },
     {
       "id": "song_167",
@@ -277,7 +289,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aiki%20Da%20Wuyar%20Koyo.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aiki%20Da%20Wuyar%20Koyo.mp3",
+      "path": "Aiki Da Wuyar Koyo.mp3",
+      "blobSha": "1d51192efce6ba0b822b117a8322dbc13c8e4cdf",
+      "sizeBytes": 6220076
     },
     {
       "id": "song_168",
@@ -287,7 +302,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aisha%20Bello%20Matawalle.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aisha%20Bello%20Matawalle.mp3",
+      "path": "Aisha Bello Matawalle.mp3",
+      "blobSha": "9154312f95f53a073e558d739c5d9b0915534f32",
+      "sizeBytes": 5103404
     },
     {
       "id": "song_169",
@@ -297,7 +315,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aisha%20Kwankwaso%20Amarya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aisha%20Kwankwaso%20Amarya.mp3",
+      "path": "Aisha Kwankwaso Amarya.mp3",
+      "blobSha": "d92addbfc0540dcfc6ea44ec3cdc66863b0c9508",
+      "sizeBytes": 4330028
     },
     {
       "id": "song_170",
@@ -307,7 +328,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aisha%20Ummi%20Elrufai.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aisha%20Ummi%20Elrufai.mp3",
+      "path": "Aisha Ummi Elrufai.mp3",
+      "blobSha": "a6a5240fcfef917d0eb825000f205442cf410123",
+      "sizeBytes": 3206060
     },
     {
       "id": "song_171",
@@ -317,7 +341,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Al-Amin%20X%20Hauwau.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Al-Amin%20X%20Hauwau.mp3",
+      "path": "Al-Amin X Hauwau.mp3",
+      "blobSha": "939cd9d31f58c17ee3b2186cc9b125fd03f18905",
+      "sizeBytes": 3341612
     },
     {
       "id": "song_172",
@@ -327,7 +354,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Alhan%20Islam.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Alhan%20Islam.mp3",
+      "path": "Alhan Islam.mp3",
+      "blobSha": "a54c06d4f997fd9316371a40aa141966b63a3f7f",
+      "sizeBytes": 2573996
     },
     {
       "id": "song_173",
@@ -337,7 +367,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Alkasim%20Gold.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Alkasim%20Gold.mp3",
+      "path": "Alkasim Gold.mp3",
+      "blobSha": "d7364570f6a29c269c69f4bdf80eaeac3191f42e",
+      "sizeBytes": 2960684
     },
     {
       "id": "song_174",
@@ -347,7 +380,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Alkawari%20ya%20cika.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Alkawari%20ya%20cika.mp3",
+      "path": "Alkawari ya cika.mp3",
+      "blobSha": "754a1ea913dca956cea465b44258e88b48d72dc6",
+      "sizeBytes": 13306412
     },
     {
       "id": "song_175",
@@ -357,7 +393,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/All%20For%20You%20ft%20Sals%20Fateetee.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/All%20For%20You%20ft%20Sals%20Fateetee.mp3",
+      "path": "All For You ft Sals Fateetee.mp3",
+      "blobSha": "4e197b85156507448bc2ec58eeb65e89bd4d7e9a",
+      "sizeBytes": 3808172
     },
     {
       "id": "song_176",
@@ -367,7 +406,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Allah%20Sarki%20Duniya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Allah%20Sarki%20Duniya.mp3",
+      "path": "Allah Sarki Duniya.mp3",
+      "blobSha": "d87cfdaa6c689043da2d3ab981a95ee6e4920b2c",
+      "sizeBytes": 8002604
     },
     {
       "id": "song_177",
@@ -377,7 +419,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Amarsu.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Amarsu.mp3",
+      "path": "Amarsu.mp3",
+      "blobSha": "aac8e51b8384d7045c105dcdd8510c1a47998729",
+      "sizeBytes": 3283628
     },
     {
       "id": "song_178",
@@ -387,7 +432,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Amarsu%20fatima%20Gwamna.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Amarsu%20fatima%20Gwamna.mp3",
+      "path": "Amarsu fatima Gwamna.mp3",
+      "blobSha": "6a586611851e166b24e199d3f7d5f0237aeb426f",
+      "sizeBytes": 4842668
     },
     {
       "id": "song_179",
@@ -397,7 +445,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Amarya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Amarya.mp3",
+      "path": "Amarya.mp3",
+      "blobSha": "bd7879bb3e16b88a483061da7ca431d3faee9382",
+      "sizeBytes": 5106476
     },
     {
       "id": "song_180",
@@ -407,7 +458,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Amarya%20Fatima.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Amarya%20Fatima.mp3",
+      "path": "Amarya Fatima.mp3",
+      "blobSha": "e38fa3e77c7366f509fd4a0189dfb1fa8eda8866",
+      "sizeBytes": 4510892
     },
     {
       "id": "song_181",
@@ -417,7 +471,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Amarya%20Ga%20Ango.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Amarya%20Ga%20Ango.mp3",
+      "path": "Amarya Ga Ango.mp3",
+      "blobSha": "25e668fb116d52b6bef16a34bf97ccec35b96940",
+      "sizeBytes": 4462124
     },
     {
       "id": "song_182",
@@ -427,7 +484,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Amarya%20Remake.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Amarya%20Remake.mp3",
+      "path": "Amarya Remake.mp3",
+      "blobSha": "a2f190c50e98e7d0ece7a11be5f2e16ef8a5dd38",
+      "sizeBytes": 3767852
     },
     {
       "id": "song_94",
@@ -437,7 +497,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aminiya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aminiya.mp3",
+      "path": "Aminiya.mp3",
+      "blobSha": "4d894f37b6d6b4e350a9e3e38e81e426fa2038a6",
+      "sizeBytes": 2840492
     },
     {
       "id": "song_183",
@@ -447,7 +510,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ango%20Amarya%20official.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ango%20Amarya%20official.mp3",
+      "path": "Ango Amarya official.mp3",
+      "blobSha": "30f71bfc221f6287f4521b759b1a170874cf1ed7",
+      "sizeBytes": 3711404
     },
     {
       "id": "song_184",
@@ -457,7 +523,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Annie%20Amarya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Annie%20Amarya.mp3",
+      "path": "Annie Amarya.mp3",
+      "blobSha": "68bfe694c2a08e9ba99df9dd1ffd09e48af3d416",
+      "sizeBytes": 7635116
     },
     {
       "id": "song_06",
@@ -467,7 +536,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Arewa.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Arewa.mp3",
+      "path": "Arewa.mp3",
+      "blobSha": "83329a7a7e56d04c664ec164b2e7081d130a0b82",
+      "sizeBytes": 4801196
     },
     {
       "id": "song_185",
@@ -477,7 +549,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Arewa%20Angel.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Arewa%20Angel.mp3",
+      "path": "Arewa Angel.mp3",
+      "blobSha": "70bd1a7ae1e19cdfef0f31066dd55e7e098e5346",
+      "sizeBytes": 3447212
     },
     {
       "id": "song_186",
@@ -487,7 +562,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/AREWA%20TURN%20UP%20Transcorp%20Hilton%20Abuja%202022.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/AREWA%20TURN%20UP%20Transcorp%20Hilton%20Abuja%202022.mp3",
+      "path": "AREWA TURN UP Transcorp Hilton Abuja 2022.mp3",
+      "blobSha": "97169838552a87879f28c2cd99b3f6cd9fb42071",
+      "sizeBytes": 4806956
     },
     {
       "id": "song_187",
@@ -497,7 +575,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Asha%20ruwa.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Asha%20ruwa.mp3",
+      "path": "Asha ruwa.mp3",
+      "blobSha": "e3f6c136ca7653c29df06ad89cf0e30856b0138d",
+      "sizeBytes": 8219948
     },
     {
       "id": "song_188",
@@ -507,7 +588,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Asha%20Ruwa%20Remix.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Asha%20Ruwa%20Remix.mp3",
+      "path": "Asha Ruwa Remix.mp3",
+      "blobSha": "ccf3e5b0ebd103cfb6841d5823c1276e06d5f302",
+      "sizeBytes": 9350828
     },
     {
       "id": "song_189",
@@ -517,7 +601,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Atiku%20ne%20Amsa.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Atiku%20ne%20Amsa.mp3",
+      "path": "Atiku ne Amsa.mp3",
+      "blobSha": "00de52d1661c13717f391bfd43e0e53ac73de8fd",
+      "sizeBytes": 2049452
     },
     {
       "id": "song_190",
@@ -527,7 +614,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Atiku%20ne%20Zabin%20mu.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Atiku%20ne%20Zabin%20mu.mp3",
+      "path": "Atiku ne Zabin mu.mp3",
+      "blobSha": "bc59bb8bbabe951b9db35ee345c16deeb5038b1b",
+      "sizeBytes": 8552876
     },
     {
       "id": "song_18",
@@ -537,7 +627,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aure%20yana%20da%20Dadi.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aure%20yana%20da%20Dadi.mp3",
+      "path": "Aure yana da Dadi.mp3",
+      "blobSha": "8ca4463cd6c26d5e4c66737510ec57b03673e9cf",
+      "sizeBytes": 3296684
     },
     {
       "id": "song_191",
@@ -547,7 +640,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Auren%20Jita.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Auren%20Jita.mp3",
+      "path": "Auren Jita.mp3",
+      "blobSha": "a9c7f7bb4179e13e3fa44690bc7372fbe92297b6",
+      "sizeBytes": 13674284
     },
     {
       "id": "song_192",
@@ -557,7 +653,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Auren%20Maryam.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Auren%20Maryam.mp3",
+      "path": "Auren Maryam.mp3",
+      "blobSha": "228bf637580f947e1e34301c8516a7cfcfc64c03",
+      "sizeBytes": 4715180
     },
     {
       "id": "song_193",
@@ -567,7 +666,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Auta%20Na%20Mama.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Auta%20Na%20Mama.mp3",
+      "path": "Auta Na Mama.mp3",
+      "blobSha": "4259a9260dedd90fd43168af4954e1dbce517015",
+      "sizeBytes": 5226284
     },
     {
       "id": "song_194",
@@ -577,7 +679,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aya%20Aya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Aya%20Aya.mp3",
+      "path": "Aya Aya.mp3",
+      "blobSha": "be7408767a8b2a4fd668b874e803a9b7ee7dfff4",
+      "sizeBytes": 3136556
     },
     {
       "id": "song_195",
@@ -587,7 +692,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ayyaraye%20Soyayya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ayyaraye%20Soyayya.mp3",
+      "path": "Ayyaraye Soyayya.mp3",
+      "blobSha": "7a5fcdca589d8fbdc27119767b014ab577743b8d",
+      "sizeBytes": 2282540
     },
     {
       "id": "song_196",
@@ -597,7 +705,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Baba.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Baba.mp3",
+      "path": "Baba.mp3",
+      "blobSha": "4c91dfc2b79ae8db4ccb2aa7be8ea3a43746b6e4",
+      "sizeBytes": 3843116
     },
     {
       "id": "song_197",
@@ -607,7 +718,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Babson%20Ango.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Babson%20Ango.mp3",
+      "path": "Babson Ango.mp3",
+      "blobSha": "031406f5be3007caa7b470bc8b7d6895bc6689c7",
+      "sizeBytes": 4605356
     },
     {
       "id": "song_119",
@@ -617,7 +731,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Bakandamiya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Bakandamiya.mp3",
+      "path": "Bakandamiya.mp3",
+      "blobSha": "74b24eef431c506fd42a2c9be08a79c10cd2e384",
+      "sizeBytes": 4754732
     },
     {
       "id": "song_198",
@@ -627,7 +744,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Banida%20Damuwa.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Banida%20Damuwa.mp3",
+      "path": "Banida Damuwa.mp3",
+      "blobSha": "449fa5e6c865117ed4411742376d7a5143aa6666",
+      "sizeBytes": 4201772
     },
     {
       "id": "song_199",
@@ -637,7 +757,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Bansan%20bakincika%20ba.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Bansan%20bakincika%20ba.mp3",
+      "path": "Bansan bakincika ba.mp3",
+      "blobSha": "2eeea706773e80616a00ddd29d071451a289c16e",
+      "sizeBytes": 4331180
     },
     {
       "id": "song_200",
@@ -647,7 +770,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/BAYANIN%20JITA.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/BAYANIN%20JITA.mp3",
+      "path": "BAYANIN JITA.mp3",
+      "blobSha": "03258b04ff8aa1caf00edc15116f25c77d8b7d7f",
+      "sizeBytes": 8948780
     },
     {
       "id": "song_201",
@@ -657,7 +783,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Bazawara.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Bazawara.mp3",
+      "path": "Bazawara.mp3",
+      "blobSha": "a004f4b9e2bf42e7eaeefca5f174431173cb36a3",
+      "sizeBytes": 3878444
     },
     {
       "id": "song_202",
@@ -667,7 +796,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Bikin%20Gidan%20Na%20Sarauta.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Bikin%20Gidan%20Na%20Sarauta.mp3",
+      "path": "Bikin Gidan Na Sarauta.mp3",
+      "blobSha": "87468950d26293ac280bb280aebbec027233bec3",
+      "sizeBytes": 4587692
     },
     {
       "id": "song_203",
@@ -677,7 +809,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Bikin%20Soyayya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Bikin%20Soyayya.mp3",
+      "path": "Bikin Soyayya.mp3",
+      "blobSha": "491e89671c096143b071f80f77034ee2af802d28",
+      "sizeBytes": 1750700
     },
     {
       "id": "song_204",
@@ -687,7 +822,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Bikin%20Yar%20Auta.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Bikin%20Yar%20Auta.mp3",
+      "path": "Bikin Yar Auta.mp3",
+      "blobSha": "327e130311940354400611b87aad893d9ad40748",
+      "sizeBytes": 3183020
     },
     {
       "id": "song_205",
@@ -697,7 +835,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Buri%20Uku.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Buri%20Uku.mp3",
+      "path": "Buri Uku.mp3",
+      "blobSha": "f41c660737a1be5be42689333a72bd5d35fa14c5",
+      "sizeBytes": 3146540
     },
     {
       "id": "song_28",
@@ -707,7 +848,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Call%20on%20me.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Call%20on%20me.mp3",
+      "path": "Call on me.mp3",
+      "blobSha": "1cbc51bb424d7be8035987012cd654c78a159783",
+      "sizeBytes": 2956844
     },
     {
       "id": "song_206",
@@ -717,7 +861,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Celebration%20-%20Ali%20Jita%20feat%20Di%20Ja.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Celebration%20-%20Ali%20Jita%20feat%20Di%20Ja.mp3",
+      "path": "Celebration - Ali Jita feat Di Ja.mp3",
+      "blobSha": "90564296d8bcbfd70bed0ad6f0f781993c97398e",
+      "sizeBytes": 3360812
     },
     {
       "id": "song_207",
@@ -727,7 +874,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ceto.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ceto.mp3",
+      "path": "Ceto.mp3",
+      "blobSha": "85310046ac1b158eed3c30dbea748a426d758ce9",
+      "sizeBytes": 5900204
     },
     {
       "id": "song_208",
@@ -737,7 +887,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Chiroma.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Chiroma.mp3",
+      "path": "Chiroma.mp3",
+      "blobSha": "8265a37d4877d7e199734cbb598286b6ebed9465",
+      "sizeBytes": 8030636
     },
     {
       "id": "song_209",
@@ -747,7 +900,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Daga%20Wasa.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Daga%20Wasa.mp3",
+      "path": "Daga Wasa.mp3",
+      "blobSha": "3c730cfa061d65668ef19accbb9a92d20e424a20",
+      "sizeBytes": 3104684
     },
     {
       "id": "song_210",
@@ -757,7 +913,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Dan%20Almajiri.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Dan%20Almajiri.mp3",
+      "path": "Dan Almajiri.mp3",
+      "blobSha": "0515a5e10582e9f58f329d68d598eb27b5685974",
+      "sizeBytes": 6059180
     },
     {
       "id": "song_211",
@@ -767,7 +926,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Dan%20Gatan%20Allah.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Dan%20Gatan%20Allah.mp3",
+      "path": "Dan Gatan Allah.mp3",
+      "blobSha": "7b01f33bf4012ae70771e95418af9838a25e4659",
+      "sizeBytes": 3080876
     },
     {
       "id": "song_14",
@@ -777,7 +939,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Darling.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Darling.mp3",
+      "path": "Darling.mp3",
+      "blobSha": "de4606bdbdd272e8dee6b957cbec84f84437fca9",
+      "sizeBytes": 3043244
     },
     {
       "id": "song_212",
@@ -787,7 +952,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Darling%20Remix.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Darling%20Remix.mp3",
+      "path": "Darling Remix.mp3",
+      "blobSha": "efa42fa0cba2522b019ed6b18259d433fe795c00",
+      "sizeBytes": 3876908
     },
     {
       "id": "song_54",
@@ -797,7 +965,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Dawo%20Gida.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Dawo%20Gida.mp3",
+      "path": "Dawo Gida.mp3",
+      "blobSha": "1daf4e1b25eb4732d5a6132c0894788fcba7a5f8",
+      "sizeBytes": 3363500
     },
     {
       "id": "song_20",
@@ -807,7 +978,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Dije.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Dije.mp3",
+      "path": "Dije.mp3",
+      "blobSha": "30529b2c4a24da243ebea2e41721427306bcfd2d",
+      "sizeBytes": 2147756
     },
     {
       "id": "song_213",
@@ -817,7 +991,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Duniya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Duniya.mp3",
+      "path": "Duniya.mp3",
+      "blobSha": "0dbe3a59cb086b97b1cdb4ac6a593a32af9c5157",
+      "sizeBytes": 5841068
     },
     {
       "id": "song_214",
@@ -827,7 +1004,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Excellency%20Nafisa.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Excellency%20Nafisa.mp3",
+      "path": "Excellency Nafisa.mp3",
+      "blobSha": "30705a111989e7c42f4dcbd72133c39b7471a7c9",
+      "sizeBytes": 5374508
     },
     {
       "id": "song_215",
@@ -837,7 +1017,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Farida.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Farida.mp3",
+      "path": "Farida.mp3",
+      "blobSha": "73c030cd4490d161fe108dfce5b3981657b69a83",
+      "sizeBytes": 3036332
     },
     {
       "id": "song_216",
@@ -847,7 +1030,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Farida%20Bello%20Matawalle.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Farida%20Bello%20Matawalle.mp3",
+      "path": "Farida Bello Matawalle.mp3",
+      "blobSha": "733b19d9e823f6b94874f3a29af6b94cdd3ce3a9",
+      "sizeBytes": 5008940
     },
     {
       "id": "song_46",
@@ -857,7 +1043,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Farin%20Wata.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Farin%20Wata.mp3",
+      "path": "Farin Wata.mp3",
+      "blobSha": "d989a65d6d39772b7d10feb85b05b2f920f1f059",
+      "sizeBytes": 4936364
     },
     {
       "id": "song_217",
@@ -867,7 +1056,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Fatima%20Goje.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Fatima%20Goje.mp3",
+      "path": "Fatima Goje.mp3",
+      "blobSha": "18c3a888e0dd197be4e74da36d235a9e77506602",
+      "sizeBytes": 4399532
     },
     {
       "id": "song_218",
@@ -877,7 +1069,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Fiddausi.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Fiddausi.mp3",
+      "path": "Fiddausi.mp3",
+      "blobSha": "c1edd04d0be298e6c3734117e44173e4b8591f31",
+      "sizeBytes": 2797100
     },
     {
       "id": "song_219",
@@ -887,7 +1082,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Gari%20Ya%20Waye.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Gari%20Ya%20Waye.mp3",
+      "path": "Gari Ya Waye.mp3",
+      "blobSha": "5c4e90d0d03e4e2cd0144c4a78803a8c1ed5413c",
+      "sizeBytes": 3484076
     },
     {
       "id": "song_220",
@@ -897,7 +1095,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Gimbiya%20Aisha.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Gimbiya%20Aisha.mp3",
+      "path": "Gimbiya Aisha.mp3",
+      "blobSha": "af7a8e80bdf8a2aa49d6672d23cdd9719a84620f",
+      "sizeBytes": 4669868
     },
     {
       "id": "song_221",
@@ -907,7 +1108,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Gimbiya%20Jamila.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Gimbiya%20Jamila.mp3",
+      "path": "Gimbiya Jamila.mp3",
+      "blobSha": "d6d710984640c0f2eac9f8aca83316fb92cf3d31",
+      "sizeBytes": 5944748
     },
     {
       "id": "song_222",
@@ -917,7 +1121,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Gimbiyar%20Hakimi.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Gimbiyar%20Hakimi.mp3",
+      "path": "Gimbiyar Hakimi.mp3",
+      "blobSha": "ab9837a0770f6dbc677536fa2f3b66d682325c86",
+      "sizeBytes": 4587692
     },
     {
       "id": "song_131",
@@ -927,7 +1134,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Giyar%20Mulki.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Giyar%20Mulki.mp3",
+      "path": "Giyar Mulki.mp3",
+      "blobSha": "eebdf75b93444ee14862a05d873d3277ba23fd58",
+      "sizeBytes": 3910700
     },
     {
       "id": "song_223",
@@ -937,7 +1147,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Gololo%20Family.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Gololo%20Family.mp3",
+      "path": "Gololo Family.mp3",
+      "blobSha": "193c57a8737dfddfeecaf2400ea93e50834cd6b7",
+      "sizeBytes": 3329324
     },
     {
       "id": "song_224",
@@ -947,7 +1160,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Habiba.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Habiba.mp3",
+      "path": "Habiba.mp3",
+      "blobSha": "28e50ebe65920daf72b63c9e10a039575c4ba2e3",
+      "sizeBytes": 3161132
     },
     {
       "id": "song_51",
@@ -957,7 +1173,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hadiza.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hadiza.mp3",
+      "path": "Hadiza.mp3",
+      "blobSha": "a7b8b6216a41fb0842d741405a72e2de133d5718",
+      "sizeBytes": 3875372
     },
     {
       "id": "song_225",
@@ -967,7 +1186,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hadiza%20Kere.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hadiza%20Kere.mp3",
+      "path": "Hadiza Kere.mp3",
+      "blobSha": "8a8f40614a018e86c935e7b131bc1fe8e58583f2",
+      "sizeBytes": 4375340
     },
     {
       "id": "song_226",
@@ -977,7 +1199,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Haj%20Amina%20Namadi.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Haj%20Amina%20Namadi.mp3",
+      "path": "Haj Amina Namadi.mp3",
+      "blobSha": "e310ff0588db64d613c6bab3183688906a8addb2",
+      "sizeBytes": 17010476
     },
     {
       "id": "song_145",
@@ -987,7 +1212,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hajara.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hajara.mp3",
+      "path": "Hajara.mp3",
+      "blobSha": "5835f9de59f676e183be73920e15e19fbfb86d96",
+      "sizeBytes": 2980268
     },
     {
       "id": "song_227",
@@ -997,7 +1225,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hajia%20Shafaatu.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hajia%20Shafaatu.mp3",
+      "path": "Hajia Shafaatu.mp3",
+      "blobSha": "d8a3f0b1259ca92e0c858b6f181a76d48b21ab41",
+      "sizeBytes": 5547692
     },
     {
       "id": "song_228",
@@ -1007,7 +1238,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Halimatu%20sadiya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Halimatu%20sadiya.mp3",
+      "path": "Halimatu sadiya.mp3",
+      "blobSha": "ada4bce500bf47dae1db6bdc3d0ab642f2e59df4",
+      "sizeBytes": 4932140
     },
     {
       "id": "song_106",
@@ -1017,7 +1251,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Halimatus%20Sadiya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Halimatus%20Sadiya.mp3",
+      "path": "Halimatus Sadiya.mp3",
+      "blobSha": "4f3ca5d029fa363abf2fe0a7698ad6fc426d19d7",
+      "sizeBytes": 5108396
     },
     {
       "id": "song_229",
@@ -1027,7 +1264,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hambali%20Angon%20Safiya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hambali%20Angon%20Safiya.mp3",
+      "path": "Hambali Angon Safiya.mp3",
+      "blobSha": "5749f062be603e12e5c2ea9ed93c1a17e89a3978",
+      "sizeBytes": 3708332
     },
     {
       "id": "song_230",
@@ -1037,7 +1277,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hanta%20da%20Jini.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hanta%20da%20Jini.mp3",
+      "path": "Hanta da Jini.mp3",
+      "blobSha": "5e1ab77783e0cc3857a0f77eeb1494f820048acc",
+      "sizeBytes": 3543596
     },
     {
       "id": "song_26",
@@ -1047,7 +1290,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hauwa.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hauwa.mp3",
+      "path": "Hauwa.mp3",
+      "blobSha": "4139251fcf36024f13c8774bb7fe29aefc367e10",
+      "sizeBytes": 3989420
     },
     {
       "id": "song_231",
@@ -1057,7 +1303,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hayya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hayya.mp3",
+      "path": "Hayya.mp3",
+      "blobSha": "e486dd65175117110f24461a9ea5795ccf23d888",
+      "sizeBytes": 4904492
     },
     {
       "id": "song_232",
@@ -1067,7 +1316,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hubbi%20Aisha.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hubbi%20Aisha.mp3",
+      "path": "Hubbi Aisha.mp3",
+      "blobSha": "677c5ebd0020306aea6ffb5bea1fe280e5241055",
+      "sizeBytes": 4342316
     },
     {
       "id": "song_233",
@@ -1077,7 +1329,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Huriya%20dauda%20lawan%20dare.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Huriya%20dauda%20lawan%20dare.mp3",
+      "path": "Huriya dauda lawan dare.mp3",
+      "blobSha": "a89a2f9acabdc18f8701546c79ec5de7bf0ac7e0",
+      "sizeBytes": 6480812
     },
     {
       "id": "song_234",
@@ -1087,7 +1342,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hustle.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Hustle.mp3",
+      "path": "Hustle.mp3",
+      "blobSha": "7b2c7fc8a45797c88621333167bbcfeec0ab97a8",
+      "sizeBytes": 3529388
     },
     {
       "id": "song_235",
@@ -1097,7 +1355,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/I%20Miss%20You.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/I%20Miss%20You.mp3",
+      "path": "I Miss You.mp3",
+      "blobSha": "d11f6e1a8d4d2317bd265ca576370614c82c8203",
+      "sizeBytes": 2602796
     },
     {
       "id": "song_236",
@@ -1107,7 +1368,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ina%20ma.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ina%20ma.mp3",
+      "path": "Ina ma.mp3",
+      "blobSha": "b3863121e9b1f7954da228fa642aa570a1783f37",
+      "sizeBytes": 3098540
     },
     {
       "id": "song_237",
@@ -1117,7 +1381,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Incense%20Palace%20Fadar%20Kamshi.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Incense%20Palace%20Fadar%20Kamshi.mp3",
+      "path": "Incense Palace Fadar Kamshi.mp3",
+      "blobSha": "1770395115212a1b31e3c9c316bc0c777d916050",
+      "sizeBytes": 1714220
     },
     {
       "id": "song_15",
@@ -1127,7 +1394,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/INDO.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/INDO.mp3",
+      "path": "INDO.mp3",
+      "blobSha": "a78af6df4d14269ae339ba70eb1f770ff6ccec69",
+      "sizeBytes": 3524780
     },
     {
       "id": "song_238",
@@ -1137,7 +1407,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Jawabi.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Jawabi.mp3",
+      "path": "Jawabi.mp3",
+      "blobSha": "67ae58484d9230dd3adc5d0e7a388329f34b2d99",
+      "sizeBytes": 3954860
     },
     {
       "id": "song_239",
@@ -1147,7 +1420,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Kano.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Kano.mp3",
+      "path": "Kano.mp3",
+      "blobSha": "b699ce8904afb68bb95f00ee775320f46c251308",
+      "sizeBytes": 4895276
     },
     {
       "id": "song_240",
@@ -1157,7 +1433,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Kauna.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Kauna.mp3",
+      "path": "Kauna.mp3",
+      "blobSha": "d303b49507fe9a0b971b24d13c76a53b952a2064",
+      "sizeBytes": 3843500
     },
     {
       "id": "song_241",
@@ -1167,7 +1446,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Kauran%20Bauchi.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Kauran%20Bauchi.mp3",
+      "path": "Kauran Bauchi.mp3",
+      "blobSha": "b675399a7cfa5e5c922333f89be487fc6a8a14be",
+      "sizeBytes": 14940716
     },
     {
       "id": "song_85",
@@ -1177,7 +1459,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ke%20Ce.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ke%20Ce.mp3",
+      "path": "Ke Ce.mp3",
+      "blobSha": "80c020a3ae41ebd438e4bb279fdb1a0163266839",
+      "sizeBytes": 8097452
     },
     {
       "id": "song_242",
@@ -1187,7 +1472,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Kece.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Kece.mp3",
+      "path": "Kece.mp3",
+      "blobSha": "b5bf4e377505abd6d3137d8be53f94367ab2b5b5",
+      "sizeBytes": 3133484
     },
     {
       "id": "song_133",
@@ -1197,7 +1485,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Kishi.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Kishi.mp3",
+      "path": "Kishi.mp3",
+      "blobSha": "bc7f9f99a94e466530a0c1717b5386b0b8dd82a6",
+      "sizeBytes": 5518508
     },
     {
       "id": "song_243",
@@ -1207,7 +1498,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Kurman%20Zance.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Kurman%20Zance.mp3",
+      "path": "Kurman Zance.mp3",
+      "blobSha": "2b49cf15e3558cd4eeda45d8ea2be3dc72996be2",
+      "sizeBytes": 3183404
     },
     {
       "id": "song_244",
@@ -1217,7 +1511,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Labari.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Labari.mp3",
+      "path": "Labari.mp3",
+      "blobSha": "2dc5b0f4bb4b9262dfa7e2a89cee277d3dc12f2a",
+      "sizeBytes": 3824300
     },
     {
       "id": "song_245",
@@ -1227,7 +1524,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ladidiya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ladidiya.mp3",
+      "path": "Ladidiya.mp3",
+      "blobSha": "235816eca1a07886044711c14af85750a6a0a948",
+      "sizeBytes": 3879980
     },
     {
       "id": "song_246",
@@ -1237,7 +1537,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Laila.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Laila.mp3",
+      "path": "Laila.mp3",
+      "blobSha": "692a14333e469643f038ec70a541c0dd31f3b7ab",
+      "sizeBytes": 5885996
     },
     {
       "id": "song_247",
@@ -1247,7 +1550,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/LAILA%20ALI%20JITA%20%26%20MAHMOD%20NAGUDU.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/LAILA%20ALI%20JITA%20%26%20MAHMOD%20NAGUDU.mp3",
+      "path": "LAILA ALI JITA & MAHMOD NAGUDU.mp3",
+      "blobSha": "395b9914f71342fe76f55f9876b828d9ac45ef8a",
+      "sizeBytes": 5312684
     },
     {
       "id": "song_248",
@@ -1257,7 +1563,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Love.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Love.mp3",
+      "path": "Love.mp3",
+      "blobSha": "4a6940453ca82bc0cf48b11c5c13e44ed58264a6",
+      "sizeBytes": 3441068
     },
     {
       "id": "song_249",
@@ -1267,7 +1576,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Lu%27u%20Lu%27u.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Lu%27u%20Lu%27u.mp3",
+      "path": "Lu'u Lu'u.mp3",
+      "blobSha": "6ebe565f1e9786c2ee8c23a939a2fb614b0f72e5",
+      "sizeBytes": 5699756
     },
     {
       "id": "song_250",
@@ -1277,7 +1589,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Luwai.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Luwai.mp3",
+      "path": "Luwai.mp3",
+      "blobSha": "5e580c9b2e2b60834bb44b61d13a645b1fcc2ef1",
+      "sizeBytes": 5637548
     },
     {
       "id": "song_135",
@@ -1287,7 +1602,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mai%20jita.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mai%20jita.mp3",
+      "path": "Mai jita.mp3",
+      "blobSha": "8e87b3ffac7244e47fbead6a02c5c19571fd4899",
+      "sizeBytes": 3808172
     },
     {
       "id": "song_30",
@@ -1297,7 +1615,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mai%20Waka.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mai%20Waka.mp3",
+      "path": "Mai Waka.mp3",
+      "blobSha": "ea5885387d21a9575f868d09afda410957cc8775",
+      "sizeBytes": 3437996
     },
     {
       "id": "song_74",
@@ -1307,7 +1628,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Maimuna.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Maimuna.mp3",
+      "path": "Maimuna.mp3",
+      "blobSha": "26d27a3f78f030cf5008bc43c512a7aa2da3a3ab",
+      "sizeBytes": 2606636
     },
     {
       "id": "song_251",
@@ -1317,7 +1641,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mama%20Gimbiya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mama%20Gimbiya.mp3",
+      "path": "Mama Gimbiya.mp3",
+      "blobSha": "21da79ace7b77c1caa8159f84f412747dd1989dc",
+      "sizeBytes": 4934828
     },
     {
       "id": "song_252",
@@ -1327,7 +1654,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mama%20na%20New%20Remix.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mama%20na%20New%20Remix.mp3",
+      "path": "Mama na New Remix.mp3",
+      "blobSha": "8a3f7a7e60545de66dd95d0252620666de5a05da",
+      "sizeBytes": 6351788
     },
     {
       "id": "song_16",
@@ -1337,7 +1667,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mamana.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mamana.mp3",
+      "path": "Mamana.mp3",
+      "blobSha": "4cfdc3252c8a8a4a1ac58d993f53127d2a5bd357",
+      "sizeBytes": 9535532
     },
     {
       "id": "song_253",
@@ -1347,7 +1680,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Manga.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Manga.mp3",
+      "path": "Manga.mp3",
+      "blobSha": "6abaf186d648a9d39c61bbb0f48a909ff11ca7e9",
+      "sizeBytes": 4133036
     },
     {
       "id": "song_31",
@@ -1357,7 +1693,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/MANYAN%20MATA.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/MANYAN%20MATA.mp3",
+      "path": "MANYAN MATA.mp3",
+      "blobSha": "4cdc2f2facc2de491311f04a03a462b69092ed47",
+      "sizeBytes": 5781164
     },
     {
       "id": "song_95",
@@ -1367,7 +1706,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/MARYAM.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/MARYAM.mp3",
+      "path": "MARYAM.mp3",
+      "blobSha": "b3f4041fda424b969213dd29e5f17fa7c68a9e72",
+      "sizeBytes": 4735148
     },
     {
       "id": "song_254",
@@ -1377,7 +1719,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Maryam%20hannamy%20Amarya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Maryam%20hannamy%20Amarya.mp3",
+      "path": "Maryam hannamy Amarya.mp3",
+      "blobSha": "914a9cced0ce68ea3cfe6a33f9613db9c8bbaf19",
+      "sizeBytes": 5087660
     },
     {
       "id": "song_255",
@@ -1387,7 +1732,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Maryama.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Maryama.mp3",
+      "path": "Maryama.mp3",
+      "blobSha": "ef9630350caa9c1bb69ec87696d368dbf0148e7d",
+      "sizeBytes": 5168300
     },
     {
       "id": "song_256",
@@ -1397,7 +1745,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Masoyanmu%20feat%20Abubakar%20Sani.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Masoyanmu%20feat%20Abubakar%20Sani.mp3",
+      "path": "Masoyanmu feat Abubakar Sani.mp3",
+      "blobSha": "21303703b8d33f5a6c1285d2c3f9de25e80b554b",
+      "sizeBytes": 5495852
     },
     {
       "id": "song_257",
@@ -1407,7 +1758,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Masoyiya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Masoyiya.mp3",
+      "path": "Masoyiya.mp3",
+      "blobSha": "9483ca3b831b2b2ac2fd582e4b51e9cf7181f2ad",
+      "sizeBytes": 2565164
     },
     {
       "id": "song_258",
@@ -1417,7 +1771,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mata.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mata.mp3",
+      "path": "Mata.mp3",
+      "blobSha": "e64145e5c4d5777eb1c66c48e07a870fdeeb8afe",
+      "sizeBytes": 2962604
     },
     {
       "id": "song_259",
@@ -1427,7 +1784,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mata%20Da%20Maza.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mata%20Da%20Maza.mp3",
+      "path": "Mata Da Maza.mp3",
+      "blobSha": "4d31efc21c51f5a1739519d9f82b39de64e74a4d",
+      "sizeBytes": 4955564
     },
     {
       "id": "song_260",
@@ -1437,7 +1797,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Matan%20arewa%20feat%20Nazifi%20Asnanic.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Matan%20arewa%20feat%20Nazifi%20Asnanic.mp3",
+      "path": "Matan arewa feat Nazifi Asnanic.mp3",
+      "blobSha": "524f41929fa29a6f5ace597fb1d83d1d89cc67cf",
+      "sizeBytes": 4401836
     },
     {
       "id": "song_261",
@@ -1447,7 +1810,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Matar%20Kirki%20Fatima.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Matar%20Kirki%20Fatima.mp3",
+      "path": "Matar Kirki Fatima.mp3",
+      "blobSha": "1e2fdca8e2f4d032889bbb6c0ab4f1cc1a1bf406",
+      "sizeBytes": 5626028
     },
     {
       "id": "song_262",
@@ -1457,7 +1823,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Matayen%20Barno.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Matayen%20Barno.mp3",
+      "path": "Matayen Barno.mp3",
+      "blobSha": "f3e66f0148440d03eda11c211bb403fc59188458",
+      "sizeBytes": 16211756
     },
     {
       "id": "song_263",
@@ -1467,7 +1836,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Matsalar%20Aure.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Matsalar%20Aure.mp3",
+      "path": "Matsalar Aure.mp3",
+      "blobSha": "7757d0e740c51e26ed61c3464ea246f504a6b9c2",
+      "sizeBytes": 4961324
     },
     {
       "id": "song_264",
@@ -1477,7 +1849,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Miladiyya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Miladiyya.mp3",
+      "path": "Miladiyya.mp3",
+      "blobSha": "008fbc234848bd10400393969833b3bda276e758",
+      "sizeBytes": 3287852
     },
     {
       "id": "song_265",
@@ -1487,7 +1862,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Muazzam%20Bello%20X%20Dr.%20Zeenat.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Muazzam%20Bello%20X%20Dr.%20Zeenat.mp3",
+      "path": "Muazzam Bello X Dr. Zeenat.mp3",
+      "blobSha": "9c9f4d15311d79779c2d3fd3ee898cc2dac3e38f",
+      "sizeBytes": 6315308
     },
     {
       "id": "song_266",
@@ -1497,7 +1875,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mubarak%20X%20Amal.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Mubarak%20X%20Amal.mp3",
+      "path": "Mubarak X Amal.mp3",
+      "blobSha": "626d4755f1b91dd11bc3ea77afcde672f3666162",
+      "sizeBytes": 6566828
     },
     {
       "id": "song_267",
@@ -1507,7 +1888,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Murmushin%20So.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Murmushin%20So.mp3",
+      "path": "Murmushin So.mp3",
+      "blobSha": "9b3f24a1007130b18be49739fcafdc755f111add",
+      "sizeBytes": 3889196
     },
     {
       "id": "song_268",
@@ -1517,7 +1901,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Murya%20daya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Murya%20daya.mp3",
+      "path": "Murya daya.mp3",
+      "blobSha": "86632e8dbb56912d64ea8d794d835a4db196fc3c",
+      "sizeBytes": 5722028
     },
     {
       "id": "song_269",
@@ -1527,7 +1914,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Musa.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Musa.mp3",
+      "path": "Musa.mp3",
+      "blobSha": "7187f35206edbd5e3efbe81a4e2536628f6e0583",
+      "sizeBytes": 7334444
     },
     {
       "id": "song_270",
@@ -1537,7 +1927,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Muyi%20Shillo.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Muyi%20Shillo.mp3",
+      "path": "Muyi Shillo.mp3",
+      "blobSha": "2adf5358c02a37fb5b1b642db783e719b62ee8ac",
+      "sizeBytes": 3787436
     },
     {
       "id": "song_271",
@@ -1547,7 +1940,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Na%20Janye.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Na%20Janye.mp3",
+      "path": "Na Janye.mp3",
+      "blobSha": "c9ad205f916f1c83a16b29bf7fe0f9b6a81a8dba",
+      "sizeBytes": 3097004
     },
     {
       "id": "song_272",
@@ -1557,7 +1953,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nafisa%20Amarya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nafisa%20Amarya.mp3",
+      "path": "Nafisa Amarya.mp3",
+      "blobSha": "55c259bc6d6a2372899ad4cfa45b7b02b677a216",
+      "sizeBytes": 3802796
     },
     {
       "id": "song_273",
@@ -1567,7 +1966,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nafisa%20Amarya%20ce.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nafisa%20Amarya%20ce.mp3",
+      "path": "Nafisa Amarya ce.mp3",
+      "blobSha": "2e819ade85096f1e128e85f4fb7df03ab6f8f0cf",
+      "sizeBytes": 3772460
     },
     {
       "id": "song_274",
@@ -1577,7 +1979,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nafisa%20Gimbiya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nafisa%20Gimbiya.mp3",
+      "path": "Nafisa Gimbiya.mp3",
+      "blobSha": "1a4b735a3cb53338a90b85168d28a49115eee225",
+      "sizeBytes": 5157164
     },
     {
       "id": "song_275",
@@ -1587,7 +1992,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nafisa%20Yar%20Gata.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nafisa%20Yar%20Gata.mp3",
+      "path": "Nafisa Yar Gata.mp3",
+      "blobSha": "cb2906511796b0fa4af5420015f282864baa2708",
+      "sizeBytes": 2927660
     },
     {
       "id": "song_276",
@@ -1597,7 +2005,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nagode.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nagode.mp3",
+      "path": "Nagode.mp3",
+      "blobSha": "d1d8b506f76e607f3fd09b7a17516edaa90a39f6",
+      "sizeBytes": 2405036
     },
     {
       "id": "song_277",
@@ -1607,7 +2018,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nagode%20Allah.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nagode%20Allah.mp3",
+      "path": "Nagode Allah.mp3",
+      "blobSha": "2778f5985b9b37c50d47ed5f1c3bbdd2c017eda2",
+      "sizeBytes": 5906348
     },
     {
       "id": "song_278",
@@ -1617,7 +2031,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nana.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nana.mp3",
+      "path": "Nana.mp3",
+      "blobSha": "d3213ae68e63d581bad0cf3eac6220f1d546b9e0",
+      "sizeBytes": 4227500
     },
     {
       "id": "song_279",
@@ -1627,7 +2044,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/NANA%20FATIMA.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/NANA%20FATIMA.mp3",
+      "path": "NANA FATIMA.mp3",
+      "blobSha": "dad2f44f4515f0a5a2996bb5a827c2deba6d4ada",
+      "sizeBytes": 5809196
     },
     {
       "id": "song_280",
@@ -1637,7 +2057,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/NANAYE.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/NANAYE.mp3",
+      "path": "NANAYE.mp3",
+      "blobSha": "cc0b980ca81bd52458af4d8ea176e642fa9404c7",
+      "sizeBytes": 3397292
     },
     {
       "id": "song_281",
@@ -1647,7 +2070,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nasamu%20Mata%20Alijita%20x%20Rahama%20Sadau.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Nasamu%20Mata%20Alijita%20x%20Rahama%20Sadau.mp3",
+      "path": "Nasamu Mata Alijita x Rahama Sadau.mp3",
+      "blobSha": "a1a4bcc4f97fae08dc882de8c7b4dd9b68d9e183",
+      "sizeBytes": 3437228
     },
     {
       "id": "song_282",
@@ -1657,7 +2083,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Never.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Never.mp3",
+      "path": "Never.mp3",
+      "blobSha": "f92e58b5077b273a49e88fb0f2e85c5f5fe3c138",
+      "sizeBytes": 2151212
     },
     {
       "id": "song_283",
@@ -1667,7 +2096,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Oga.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Oga.mp3",
+      "path": "Oga.mp3",
+      "blobSha": "6bff3ed181edb1e9e933fefae3acd92cda0bb3d4",
+      "sizeBytes": 4662188
     },
     {
       "id": "song_284",
@@ -1677,7 +2109,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Performance%20London.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Performance%20London.mp3",
+      "path": "Performance London.mp3",
+      "blobSha": "3fca01eb96abb319559ae3f7a7999d8be5bf5599",
+      "sizeBytes": 976940
     },
     {
       "id": "song_285",
@@ -1687,7 +2122,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Rahama.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Rahama.mp3",
+      "path": "Rahama.mp3",
+      "blobSha": "b666c64b88fda0f51d190f5c0dbca3d5734945ee",
+      "sizeBytes": 5473580
     },
     {
       "id": "song_286",
@@ -1697,7 +2135,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ranar%20Murna.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ranar%20Murna.mp3",
+      "path": "Ranar Murna.mp3",
+      "blobSha": "0f2a2121575159b720e75702cc58340997b9f96c",
+      "sizeBytes": 11814956
     },
     {
       "id": "song_287",
@@ -1707,7 +2148,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Rawa.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Rawa.mp3",
+      "path": "Rawa.mp3",
+      "blobSha": "27edf3b49362b0bd8328982624cd062396da732e",
+      "sizeBytes": 2602796
     },
     {
       "id": "song_117",
@@ -1717,7 +2161,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Rayuwa.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Rayuwa.mp3",
+      "path": "Rayuwa.mp3",
+      "blobSha": "fdd501ce1cc86a53b7745cc29f36927a1bbc9619",
+      "sizeBytes": 2648492
     },
     {
       "id": "song_288",
@@ -1727,7 +2174,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Rikita%20Rikita.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Rikita%20Rikita.mp3",
+      "path": "Rikita Rikita.mp3",
+      "blobSha": "e5bdc6adc93cea699fa26f61d88d6adfbd0cee3e",
+      "sizeBytes": 3798956
     },
     {
       "id": "song_289",
@@ -1737,7 +2187,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Royal%20love%20ft%20Dj%20Abba.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Royal%20love%20ft%20Dj%20Abba.mp3",
+      "path": "Royal love ft Dj Abba.mp3",
+      "blobSha": "d3aabcd76ef09d5080568408cc0cfd05e61f47a8",
+      "sizeBytes": 4672940
     },
     {
       "id": "song_61",
@@ -1747,7 +2200,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Rukayya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Rukayya.mp3",
+      "path": "Rukayya.mp3",
+      "blobSha": "1fb5da89b0e160c11f044ce7e1b7b5d2f25b92de",
+      "sizeBytes": 3014444
     },
     {
       "id": "song_109",
@@ -1757,7 +2213,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Saadatu.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Saadatu.mp3",
+      "path": "Saadatu.mp3",
+      "blobSha": "20ae3d74a7babf3a9d36d365afe9a26d30eff843",
+      "sizeBytes": 3356588
     },
     {
       "id": "song_290",
@@ -1767,7 +2226,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sabuwar%20Amarya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sabuwar%20Amarya.mp3",
+      "path": "Sabuwar Amarya.mp3",
+      "blobSha": "ed2658bf5858a0d37aca3158c70398f2cbc992a4",
+      "sizeBytes": 3251756
     },
     {
       "id": "song_25",
@@ -1777,7 +2239,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sadaki.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sadaki.mp3",
+      "path": "Sadaki.mp3",
+      "blobSha": "b1e7337d32c61588e96d43b843e5faf5a9446047",
+      "sizeBytes": 3701420
     },
     {
       "id": "song_291",
@@ -1787,7 +2252,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sadi%20x%20Habiba.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sadi%20x%20Habiba.mp3",
+      "path": "Sadi x Habiba.mp3",
+      "blobSha": "288346dafb3e138eaf2ebcd4ea096d7aad9ff24a",
+      "sizeBytes": 5941676
     },
     {
       "id": "song_292",
@@ -1797,7 +2265,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sahiba.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sahiba.mp3",
+      "path": "Sahiba.mp3",
+      "blobSha": "df85c30c68cc7d7d99bd41cd65aab05ea0a77285",
+      "sizeBytes": 5043116
     },
     {
       "id": "song_293",
@@ -1807,7 +2278,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sai%20da%20zaman%20lafiya%20-%20Murya%20daya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sai%20da%20zaman%20lafiya%20-%20Murya%20daya.mp3",
+      "path": "Sai da zaman lafiya - Murya daya.mp3",
+      "blobSha": "17c632903b8427b4bebb876a5b2ef52f9854754f",
+      "sizeBytes": 7476140
     },
     {
       "id": "song_294",
@@ -1817,7 +2291,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sakina%20Maina.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sakina%20Maina.mp3",
+      "path": "Sakina Maina.mp3",
+      "blobSha": "121bef8ef34a54f1974ba3dc8c0318273e0dfaa9",
+      "sizeBytes": 3974828
     },
     {
       "id": "song_295",
@@ -1827,7 +2304,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sako.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sako.mp3",
+      "path": "Sako.mp3",
+      "blobSha": "a7cbac018f8f5f5fa5120d4c9f3a5872a3046051",
+      "sizeBytes": 2665388
     },
     {
       "id": "song_296",
@@ -1837,7 +2317,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Saleem%20X%20Shafaatu.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Saleem%20X%20Shafaatu.mp3",
+      "path": "Saleem X Shafaatu.mp3",
+      "blobSha": "fae990921d0225faec2aa8d667e9f6b20848ff06",
+      "sizeBytes": 6948524
     },
     {
       "id": "song_297",
@@ -1847,7 +2330,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/SALLAMA%20Ft%20Ado%20Gwanja.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/SALLAMA%20Ft%20Ado%20Gwanja.mp3",
+      "path": "SALLAMA Ft Ado Gwanja.mp3",
+      "blobSha": "a806c26af7784cf495093a9559b2ddd22c09924f",
+      "sizeBytes": 3445292
     },
     {
       "id": "song_298",
@@ -1857,7 +2343,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sallama%20Turakin%20Mubi.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sallama%20Turakin%20Mubi.mp3",
+      "path": "Sallama Turakin Mubi.mp3",
+      "blobSha": "e3660c02b716c52e6c03dfdeaed78bb0186da313",
+      "sizeBytes": 3183404
     },
     {
       "id": "song_299",
@@ -1867,7 +2356,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Salma.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Salma.mp3",
+      "path": "Salma.mp3",
+      "blobSha": "6e549fb2cc82e94a4f233b96b1180999479859bf",
+      "sizeBytes": 2615084
     },
     {
       "id": "song_68",
@@ -1877,7 +2369,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sama.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sama.mp3",
+      "path": "Sama.mp3",
+      "blobSha": "11941934eb1ae951d3ba43e77301c83688248209",
+      "sizeBytes": 4758956
     },
     {
       "id": "song_300",
@@ -1887,7 +2382,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Samari.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Samari.mp3",
+      "path": "Samari.mp3",
+      "blobSha": "eb774b9a8c86c9bc817dbde1d9a9e5acafab1c2a",
+      "sizeBytes": 13259564
     },
     {
       "id": "song_29",
@@ -1897,7 +2395,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/SAMINAI.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/SAMINAI.mp3",
+      "path": "SAMINAI.mp3",
+      "blobSha": "6f6dc8f7513088523235c783c03f236d2ab8630d",
+      "sizeBytes": 3588140
     },
     {
       "id": "song_301",
@@ -1907,7 +2408,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sarauniya%20Hureeyerh.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sarauniya%20Hureeyerh.mp3",
+      "path": "Sarauniya Hureeyerh.mp3",
+      "blobSha": "555db37493220f18720e1335a6c30325e56cd45b",
+      "sizeBytes": 3226796
     },
     {
       "id": "song_302",
@@ -1917,7 +2421,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sarauniyar%20Kasar%20Hausa.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sarauniyar%20Kasar%20Hausa.mp3",
+      "path": "Sarauniyar Kasar Hausa.mp3",
+      "blobSha": "25fff77613f51d91ef6852ce21282a2d62a006d0",
+      "sizeBytes": 6410924
     },
     {
       "id": "song_303",
@@ -1927,7 +2434,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sardaunan%20Dutse%20Nasir%20Haladu%20Dano.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sardaunan%20Dutse%20Nasir%20Haladu%20Dano.mp3",
+      "path": "Sardaunan Dutse Nasir Haladu Dano.mp3",
+      "blobSha": "f19d1d6149527f9941f8ded91b41e9a47237a0f9",
+      "sizeBytes": 3514028
     },
     {
       "id": "song_304",
@@ -1937,7 +2447,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sarkin%20motocin%20kasar%20Hausa%20Al%20Amin.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sarkin%20motocin%20kasar%20Hausa%20Al%20Amin.mp3",
+      "path": "Sarkin motocin kasar Hausa Al Amin.mp3",
+      "blobSha": "1a29340439ccf62b8d1dc73362b0f9fcc0f8353d",
+      "sizeBytes": 3561644
     },
     {
       "id": "song_305",
@@ -1947,7 +2460,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Seriki%20Yaki%20Ilorin.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Seriki%20Yaki%20Ilorin.mp3",
+      "path": "Seriki Yaki Ilorin.mp3",
+      "blobSha": "4ce847cdcdc847ae5933b64d97eb4aab50795b6b",
+      "sizeBytes": 5809196
     },
     {
       "id": "song_306",
@@ -1957,7 +2473,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Share%20Kukana%20Rabbana.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Share%20Kukana%20Rabbana.mp3",
+      "path": "Share Kukana Rabbana.mp3",
+      "blobSha": "494c307dd29b57bed4337444d70532fb1f97486f",
+      "sizeBytes": 8110124
     },
     {
       "id": "song_307",
@@ -1967,7 +2486,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/So%20sinadari.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/So%20sinadari.mp3",
+      "path": "So sinadari.mp3",
+      "blobSha": "74c239654c81c70e2c17b0787f7cf08371dba597",
+      "sizeBytes": 6483884
     },
     {
       "id": "song_308",
@@ -1977,7 +2499,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/SOYAYYA%20DADI.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/SOYAYYA%20DADI.mp3",
+      "path": "SOYAYYA DADI.mp3",
+      "blobSha": "e600ecee18daad5122965ffa0693a6ecb256267c",
+      "sizeBytes": 6162476
     },
     {
       "id": "song_309",
@@ -1987,7 +2512,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Soyayya%20Ruwan%20Zuma.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Soyayya%20Ruwan%20Zuma.mp3",
+      "path": "Soyayya Ruwan Zuma.mp3",
+      "blobSha": "e08050c3972e85bf390daceab3480a6269057baa",
+      "sizeBytes": 2953772
     },
     {
       "id": "song_310",
@@ -1997,7 +2525,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sulaiman%20da%20Aisha.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sulaiman%20da%20Aisha.mp3",
+      "path": "Sulaiman da Aisha.mp3",
+      "blobSha": "3909e7978a7f17d6353c9ae8e63835b57ed16c4b",
+      "sizeBytes": 4924844
     },
     {
       "id": "song_311",
@@ -2007,7 +2538,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sultana%20X%20Ashraf.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sultana%20X%20Ashraf.mp3",
+      "path": "Sultana X Ashraf.mp3",
+      "blobSha": "65bd738d0da4b654116802751152e222ec08433a",
+      "sizeBytes": 4596524
     },
     {
       "id": "song_312",
@@ -2017,7 +2551,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sunusi%20Lamido.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Sunusi%20Lamido.mp3",
+      "path": "Sunusi Lamido.mp3",
+      "blobSha": "0288a6da0e20df23bdd40bc90e18499923c12b8c",
+      "sizeBytes": 7546028
     },
     {
       "id": "song_78",
@@ -2027,7 +2564,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Superstar.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Superstar.mp3",
+      "path": "Superstar.mp3",
+      "blobSha": "150825860cc122466f87a647a048bfa2f69e8a35",
+      "sizeBytes": 3114284
     },
     {
       "id": "song_313",
@@ -2037,7 +2577,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Suraj%20X%20Fatima.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Suraj%20X%20Fatima.mp3",
+      "path": "Suraj X Fatima.mp3",
+      "blobSha": "4f71a46e569958be6015740ff7bef97a0bb10cee",
+      "sizeBytes": 7273388
     },
     {
       "id": "song_314",
@@ -2047,7 +2590,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Taho%20Taho.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Taho%20Taho.mp3",
+      "path": "Taho Taho.mp3",
+      "blobSha": "f5e015ad4deda21073ec556ebcc90557435b3faa",
+      "sizeBytes": 2881196
     },
     {
       "id": "song_315",
@@ -2057,7 +2603,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/TAKEN%20AREWA.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/TAKEN%20AREWA.mp3",
+      "path": "TAKEN AREWA.mp3",
+      "blobSha": "5a00b424549a9661519d92554f779fb66fd31fcb",
+      "sizeBytes": 1355180
     },
     {
       "id": "song_316",
@@ -2067,7 +2616,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/TAKEN%20AREWA%20MURYA%20DAYA.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/TAKEN%20AREWA%20MURYA%20DAYA.mp3",
+      "path": "TAKEN AREWA MURYA DAYA.mp3",
+      "blobSha": "a7176a37a15a95a7b8eb58b7edbf919bbab1c4f4",
+      "sizeBytes": 2668844
     },
     {
       "id": "song_63",
@@ -2077,7 +2629,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Tambura.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Tambura.mp3",
+      "path": "Tambura.mp3",
+      "blobSha": "719e8c819206cd4f178b3544135dd0efea4bbd45",
+      "sizeBytes": 3793196
     },
     {
       "id": "song_317",
@@ -2087,7 +2642,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Tamburan%20Samira.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Tamburan%20Samira.mp3",
+      "path": "Tamburan Samira.mp3",
+      "blobSha": "cc1324c00754c0f806702cea61bc610723bcc149",
+      "sizeBytes": 2938412
     },
     {
       "id": "song_318",
@@ -2097,7 +2655,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Tarkon%20Qauna.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Tarkon%20Qauna.mp3",
+      "path": "Tarkon Qauna.mp3",
+      "blobSha": "d1ee75e71b463342f4b0b32bc7810fd000d430c6",
+      "sizeBytes": 4409132
     },
     {
       "id": "song_23",
@@ -2107,7 +2668,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Tauraruwa.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Tauraruwa.mp3",
+      "path": "Tauraruwa.mp3",
+      "blobSha": "0beee57831077d972a8f7514e25759efe4363f13",
+      "sizeBytes": 2383916
     },
     {
       "id": "song_319",
@@ -2117,7 +2681,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Tsuntsun%20Soyayya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Tsuntsun%20Soyayya.mp3",
+      "path": "Tsuntsun Soyayya.mp3",
+      "blobSha": "71df9a853d7a925e745b6ec71d6a0a5e5f20e9f3",
+      "sizeBytes": 6242348
     },
     {
       "id": "song_320",
@@ -2127,7 +2694,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Tuba.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Tuba.mp3",
+      "path": "Tuba.mp3",
+      "blobSha": "a43627d524aa8a654fe965b46e0bb14fda2ed5f9",
+      "sizeBytes": 4518188
     },
     {
       "id": "song_321",
@@ -2137,7 +2707,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Uwa.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Uwa.mp3",
+      "path": "Uwa.mp3",
+      "blobSha": "784a146b5507bb3de6e1f5af60ebc083b7a14feb",
+      "sizeBytes": 4896428
     },
     {
       "id": "song_17",
@@ -2147,7 +2720,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Uwar%20gida.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Uwar%20gida.mp3",
+      "path": "Uwar gida.mp3",
+      "blobSha": "1aead847ace2aeb80db905ca86df7cbcb8e21d41",
+      "sizeBytes": 4693292
     },
     {
       "id": "song_322",
@@ -2157,7 +2733,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Wai%20Yaushe%20Ne.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Wai%20Yaushe%20Ne.mp3",
+      "path": "Wai Yaushe Ne.mp3",
+      "blobSha": "11fd500f8175827344b4b07ac215c6e99a198174",
+      "sizeBytes": 2967212
     },
     {
       "id": "song_323",
@@ -2167,7 +2746,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Waka.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Waka.mp3",
+      "path": "Waka.mp3",
+      "blobSha": "3fe3b2f7c31a31411aeab5af10c3cc9cc24487ec",
+      "sizeBytes": 3720620
     },
     {
       "id": "song_324",
@@ -2177,7 +2759,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Wakan%20Kishi.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Wakan%20Kishi.mp3",
+      "path": "Wakan Kishi.mp3",
+      "blobSha": "d78c6828e485bae59fb75a128c64fb87fa07f01a",
+      "sizeBytes": 5553452
     },
     {
       "id": "song_325",
@@ -2187,7 +2772,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Wayyo%20feat%20Auta%20Waziri.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Wayyo%20feat%20Auta%20Waziri.mp3",
+      "path": "Wayyo feat Auta Waziri.mp3",
+      "blobSha": "93780d06636e561303a9d8d124e7a284fd9c5fdd",
+      "sizeBytes": 3409580
     },
     {
       "id": "song_326",
@@ -2197,7 +2785,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Wayyo%20mama%20Mixed.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Wayyo%20mama%20Mixed.mp3",
+      "path": "Wayyo mama Mixed.mp3",
+      "blobSha": "5cab10ce9be376d86864879b6d19e137d8fc5077",
+      "sizeBytes": 3835820
     },
     {
       "id": "song_327",
@@ -2207,7 +2798,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yan%20Makaranta.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yan%20Makaranta.mp3",
+      "path": "Yan Makaranta.mp3",
+      "blobSha": "381dcee2f226b0625745e1c925b505163f502965",
+      "sizeBytes": 4517804
     },
     {
       "id": "song_328",
@@ -2217,7 +2811,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yan%20Mata%20rausaya.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yan%20Mata%20rausaya.mp3",
+      "path": "Yan Mata rausaya.mp3",
+      "blobSha": "ad22eef10ea4e4524936d5dc4637a45261b0bfdd",
+      "sizeBytes": 5971628
     },
     {
       "id": "song_37",
@@ -2227,7 +2824,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yar%20Fulani.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yar%20Fulani.mp3",
+      "path": "Yar Fulani.mp3",
+      "blobSha": "fcaad576f711ee635cbabd8725015bd9544baf2c",
+      "sizeBytes": 5733932
     },
     {
       "id": "song_329",
@@ -2237,7 +2837,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yara%20Yara.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yara%20Yara.mp3",
+      "path": "Yara Yara.mp3",
+      "blobSha": "313d1c5d77b8eb7877acfe7df9479296ca9cda17",
+      "sizeBytes": 4705580
     },
     {
       "id": "song_330",
@@ -2247,7 +2850,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yau%20Da%20Labari.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yau%20Da%20Labari.mp3",
+      "path": "Yau Da Labari.mp3",
+      "blobSha": "b9966f06548f293f8876fcb3df0c8df9a3e6008c",
+      "sizeBytes": 5021228
     },
     {
       "id": "song_331",
@@ -2257,7 +2863,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ye%20riyalle.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Ye%20riyalle.mp3",
+      "path": "Ye riyalle.mp3",
+      "blobSha": "38dbd8c95eb9d4baf47d4e3f58f597988f47b36b",
+      "sizeBytes": 6356012
     },
     {
       "id": "song_332",
@@ -2267,7 +2876,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yiri%20yiri.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yiri%20yiri.mp3",
+      "path": "Yiri yiri.mp3",
+      "blobSha": "fdc912be727dc9e06e3b9474b3af19d611269e3c",
+      "sizeBytes": 7336364
     },
     {
       "id": "song_333",
@@ -2277,7 +2889,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yunus%20Na%20Zahra.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Yunus%20Na%20Zahra.mp3",
+      "path": "Yunus Na Zahra.mp3",
+      "blobSha": "084d07a76e8d32c59f7a88727d76f4b3278fc89d",
+      "sizeBytes": 6441644
     },
     {
       "id": "song_75",
@@ -2287,7 +2902,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zainab.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zainab.mp3",
+      "path": "Zainab.mp3",
+      "blobSha": "380dc6ba7de642e7f775f9abd0d82a7f9dbeb636",
+      "sizeBytes": 5732780
     },
     {
       "id": "song_334",
@@ -2297,7 +2915,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zainabu.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zainabu.mp3",
+      "path": "Zainabu.mp3",
+      "blobSha": "2a9a52f5c5548a3679977656c27db0d2a7822f0c",
+      "sizeBytes": 4801196
     },
     {
       "id": "song_335",
@@ -2307,7 +2928,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zainabu%20Abu.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zainabu%20Abu.mp3",
+      "path": "Zainabu Abu.mp3",
+      "blobSha": "db76028982549385b108e80506037f346c68c553",
+      "sizeBytes": 2516012
     },
     {
       "id": "song_336",
@@ -2317,7 +2941,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zaki.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zaki.mp3",
+      "path": "Zaki.mp3",
+      "blobSha": "04c9d1f3e225482844a8cdfabfb7dd42324e8e46",
+      "sizeBytes": 3968300
     },
     {
       "id": "song_79",
@@ -2327,7 +2954,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zakin%20maza.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zakin%20maza.mp3",
+      "path": "Zakin maza.mp3",
+      "blobSha": "9e3f009db79ebb09a54a4864e9364617e94cd3e4",
+      "sizeBytes": 4801196
     },
     {
       "id": "song_32",
@@ -2337,7 +2967,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zama%20Na%20Aure.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zama%20Na%20Aure.mp3",
+      "path": "Zama Na Aure.mp3",
+      "blobSha": "fb79a74fe6a07363dec875f5d7c29ae9ece9b290",
+      "sizeBytes": 6481196
     },
     {
       "id": "song_148",
@@ -2347,7 +2980,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zaman%20Aure.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zaman%20Aure.mp3",
+      "path": "Zaman Aure.mp3",
+      "blobSha": "ed5c4717456eb7e610ac81a5ac5b7ff782e16cef",
+      "sizeBytes": 4674476
     },
     {
       "id": "song_337",
@@ -2357,7 +2993,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zaman%20Aure%20Remix.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zaman%20Aure%20Remix.mp3",
+      "path": "Zaman Aure Remix.mp3",
+      "blobSha": "fb3fedb57eaa440d3ef2a3e9e2069ae0c6da8cab",
+      "sizeBytes": 2957996
     },
     {
       "id": "song_338",
@@ -2367,7 +3006,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zamana%20Aure%20Remix.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zamana%20Aure%20Remix.mp3",
+      "path": "Zamana Aure Remix.mp3",
+      "blobSha": "d8cc0884ed2f9a505db1aa641bf7d557f37380f7",
+      "sizeBytes": 6356396
     },
     {
       "id": "song_339",
@@ -2377,7 +3019,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zinariyar%20Matan%20Gombe.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zinariyar%20Matan%20Gombe.mp3",
+      "path": "Zinariyar Matan Gombe.mp3",
+      "blobSha": "6f8ff6a1a46cb27888b62fd04c5dbf0070eed927",
+      "sizeBytes": 4012460
     },
     {
       "id": "song_340",
@@ -2387,7 +3032,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zinariyar%20turakin%20fika%20Habiba.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zinariyar%20turakin%20fika%20Habiba.mp3",
+      "path": "Zinariyar turakin fika Habiba.mp3",
+      "blobSha": "ed60a22ea9af6a26d5f4c05370d960f1994ada02",
+      "sizeBytes": 7000364
     },
     {
       "id": "song_341",
@@ -2397,7 +3045,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zo%20kiji.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/Zo%20kiji.mp3",
+      "path": "Zo kiji.mp3",
+      "blobSha": "fb052999804464c03c584f6ca6fcf168fa95c6a8",
+      "sizeBytes": 2715692
     },
     {
       "id": "song_342",
@@ -2407,7 +3058,10 @@
       "featuredArtist": null,
       "durationSeconds": null,
       "fileStatus": "listed",
-      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/ZOBEN%20ALKAWARI.mp3"
+      "audioUrl": "https://raw.githubusercontent.com/khdosky/alijita/main/ZOBEN%20ALKAWARI.mp3",
+      "path": "ZOBEN ALKAWARI.mp3",
+      "blobSha": "f18cb6dd21de648438433fda61c74f87d3b6f1bd",
+      "sizeBytes": 7246124
     }
   ]
 }
