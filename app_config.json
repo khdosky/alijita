@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "adsEnabled": true,
+  "useTestAds": true,
+  "bannerUnitId": "ca-app-pub-5096224919078346/8540890752",
+  "interstitialUnitId": "ca-app-pub-5096224919078346/1478099439",
+  "appOpenUnitId": "ca-app-pub-5096224919078346/3867148577",
+  "rewardedUnitId": "ca-app-pub-5096224919078346/3208673024",
+  "rewardedInterstitialUnitId": "ca-app-pub-5096224919078346/1091086625",
+  "nativeAdvanceUnitId": "ca-app-pub-5096224919078346/4988658556",
+  "interstitialPageTrigger": 7,
+  "interstitialPlayTrigger": 7,
+  "appOpenIntervalDays": 3,
+  "rewardedIntervalDays": 2,
+  "rewardedInterstitialIntervalMins": 5
+}
