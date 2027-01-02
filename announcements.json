@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "announcements": [
+    {
+      "id": "welcome-ali-jita-v1",
+      "title": "Welcome to Ali Jita Songs",
+      "message": "Enjoy the complete collection of Ali Jita songs. New tracks will appear automatically as they are published.",
+      "publishedAt": "2026-01-01T00:00:00Z",
+      "expiresAt": null,
+      "enabled": true,
+      "showInInbox": true,
+      "notifyDevice": false
+    }
+  ]
+}
